@@ -4,10 +4,10 @@ title: >-
   Tester une alerte
 level: info
 content: >-
-  <p>Alerte qui vient au dessus du menu</p>
+  <p> Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu  Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu  Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu  Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu  Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu  Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu Alerte qui vient au dessus du menu</p> <p>Alerte qui vient au dessus du menu</p>
 button:
   title: >-
-    Le bouton
+    Le bouton assez long
   url: >-
     #
   target_blank: true
